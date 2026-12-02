@@ -29,3 +29,12 @@ https://snack.expo.dev/@tung9506/arrogant-violet-candy
 
 ## 6. Tác giả
 Huỳnh Thanh Tùng
+## 7. Hình ảnh minh chứng
+
+### 7.1. Kết quả lưu nội dung
+
+![Kết quả lưu](evidence/KetQua_Luu.png)
+
+### 7.2. Kết quả xóa nội dung
+
+![Kết quả xóa](evidence/KetQua_Xoa.png)
